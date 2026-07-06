@@ -34,6 +34,7 @@ Lessons from these are absorbed into [Animus](https://github.com/AreteDriver/ani
 
 | Project | What it was | Where the patterns live now |
 |---------|-------------|----------------------------|
+| [Dossier](https://github.com/AreteDriver/Dossier) | Document intelligence (NER, provenance, forensics timeline) | Patterns extracted into Animus Mind v2.1 |
 | [anchormd](https://github.com/Arete-Consortium/anchormd) | CLAUDE.md generator + auditor | Animus document-control system |
 | [Herald](https://github.com/Arete-Consortium/Herald) | AI social promotion | Content pipeline skills in Animus Forge |
 | [Gorgon Media Engine](https://github.com/Arete-Consortium/gorgon-media-engine) | Autonomous video production (~480/mo) | Animus Forge media pipeline |
