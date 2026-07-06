@@ -1,49 +1,57 @@
 # Arete Consortium
 
-We build AI-powered products that give individuals unfair advantages — in fantasy sports, developer workflows, content production, and game tooling.
+**Games, experiments, and archived projects.** Active AI infrastructure lives at [github.com/AreteDriver](https://github.com/AreteDriver).
 
 ---
 
-## Products
+## Active Projects
 
-### [BenchGoblins](https://github.com/Arete-Consortium/BenchGoblins) — Fantasy Sports Decision Engine
-League-centric AI that turns your league's data into start/sit calls, trade evaluations, and matchup breakdowns. One commissioner pays, the whole league benefits.
-**Status:** v0.9.0 Live | **Stack:** FastAPI, Next.js, Claude API, Stripe | [benchgoblins.com](https://benchgoblins.com)
+Projects we are still developing. Most are private — this org is primarily a collaborator workspace.
 
-### [ClaudeMD Forge](https://github.com/Arete-Consortium/claudemd-forge) — CLAUDE.md Generator & Auditor
-Generate production-ready CLAUDE.md files for any project in seconds. Free on PyPI, Pro tier for teams.
-**Status:** Built, shipping to PyPI | **Stack:** Python CLI, Typer
-
-### [Herald](https://github.com/Arete-Consortium/Herald) — Automated Social Promotion
-AI-generated platform-native content for Reddit, X, and LinkedIn. Promotes your GitHub releases automatically.
-**Status:** v0.2.0 | **Stack:** FastAPI, Ollama + Claude API
-
-### [Gorgon Media Engine](https://github.com/Arete-Consortium/gorgon-media-engine) — Autonomous AI Content System
-6 channels, 8 languages, ~480 videos/month. Fully automated pipeline from script to publish.
-**Status:** Active development | **Stack:** Python, Claude API, FFmpeg
-
-### [EVE Online Tools](https://github.com/Arete-Consortium/EVE_Collection)
-Fleet management, mobile companion, and game tools for EVE Online pilots.
-**Repos:** [Gatekeeper](https://github.com/Arete-Consortium/EVE_Gatekeeper) | [Quartermaster](https://github.com/Arete-Consortium/EVE_Quartermaster) | [Collection](https://github.com/Arete-Consortium/EVE_Collection)
-
-### Animus — Personal AI Exocortex
-Sovereign, local-first, persistent personal AI. Your second brain that actually belongs to you.
-**Status:** Coming soon
+| Project | Description | Status |
+|---------|-------------|--------|
+| [Rebellion](https://github.com/Arete-Consortium/rebellion) | EVE Online rebellion simulator | 🟢 Active |
+| [AI Cards TCG](https://github.com/Arete-Consortium/aicards-tcg) | Collectible card experience about AI displacement | 🟢 Active |
+| [BenchGoblins](https://benchgoblins.com) | AI fantasy-sports decision engine | 🟢 Live (private repo) |
 
 ---
 
-## Built On
+## EVE Frontier / EVE Online Tools
 
-All products run on the **Animus engine stack** — a three-layer architecture for multi-agent orchestration:
+Space games need tools. These are ours.
 
-| Layer | Purpose | Repo |
-|-------|---------|------|
-| **Animus Core** | Identity, memory, interface | [AreteDriver/animus](https://github.com/AreteDriver/animus) |
-| **Animus Forge** | Workflows, budgets, quality gates | ^packages/forge |
-| **Animus Quorum** | Intent graphs, stigmergic coordination | ^packages/quorum |
+| Tool | Description | Status |
+|------|-------------|--------|
+| [Gatekeeper](https://edengk.com) | Route-intelligence platform with interactive 14-layer map | 🟢 Live |
+| [Monolith](https://github.com/Arete-Consortium/monolith) | On-chain anomaly detector for EVE Frontier on Sui | 📦 Archived |
+| [Argus Overview](https://github.com/AreteDriver/Argus_Overview) | Linux multi-window manager for EVE Online | 🟢 Active (moved to AreteDriver) |
+
+---
+
+## Archived Products
+
+Lessons from these are absorbed into [Animus](https://github.com/AreteDriver/animus).
+
+| Project | What it was | Where the patterns live now |
+|---------|-------------|----------------------------|
+| [anchormd](https://github.com/Arete-Consortium/anchormd) | CLAUDE.md generator + auditor | Animus document-control system |
+| [Herald](https://github.com/Arete-Consortium/Herald) | AI social promotion | Content pipeline skills in Animus Forge |
+| [Gorgon Media Engine](https://github.com/Arete-Consortium/gorgon-media-engine) | Autonomous video production (~480/mo) | Animus Forge media pipeline |
+| [convergent](https://github.com/Arete-Consortium/convergent) | Multi-agent coordination | Folded into Animus Mind v2.1 |
+
+---
+
+## Active AI Tooling → AreteDriver
+
+All current AI developer tools, exocortex infrastructure, and open-source work is under **[AreteDriver](https://github.com/AreteDriver)**:
+
+- **[animus](https://github.com/AreteDriver/animus)** — Public exocortex (55K LOC, bitemporal core, quality gates)
+- **[ai-skills](https://github.com/AreteDriver/ai-skills)** — Production-ready skills for Claude Code
+- **[memboot](https://github.com/AreteDriver/memboot)** — Zero-infrastructure persistent memory for LLMs
+- **[mcp-manager](https://github.com/AreteDriver/mcp-manager)** — MCP server management
 
 ---
 
 **Built by [ARETE](https://github.com/AreteDriver)** — AI enablement engineer, 17+ years enterprise ops, Toyota Production System practitioner.
 
-[View engineering portfolio](https://github.com/AreteDriver) | [Contact](mailto:aretedriver@gmail.com)
+[View engineering portfolio](https://aretedriver.dev) · [Contact](mailto:jamesyng79@gmail.com)
